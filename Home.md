@@ -10,12 +10,12 @@ El proyecto se centra en las técnicas de web scraping para la extracción de da
 
 ## Archivos del proyecto
 
-* src/main.py: Lanza el proceso de web scraping
-* src/incibe.py: Implementa la clase INCIBEScraper, encargada de realizar la captura y salvar los datos en un fichero
-* src/constant.py: Contiene la declaración de las constantes usadas en el proyecto
-* data/INCIBEsecwarn.json: Fichero JSON con el dataset
-* README.md: Archivo README con los puntos clave
-* LICENSE: Archivo de licencia
+* **src/main.py**: Lanza el proceso de web scraping
+* **src/incibe.py**: Implementa la clase INCIBEScraper, encargada de realizar la captura y salvar los datos en un fichero
+* **src/constant.py**: Contiene la declaración de las constantes usadas en el proyecto
+* **data/INCIBEsecwarn.json**: Fichero JSON con el dataset
+* **README.md**: Archivo README con los puntos clave
+* **LICENSE**: Archivo de licencia
 
 
 
